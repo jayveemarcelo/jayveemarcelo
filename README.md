@@ -17,7 +17,7 @@ Did travel cost more because employees traveled more, or because rates went up? 
 
 ## What I Work With
 
-| | |
+| Area | Tools and Methods |
 |---|---|
 | **Business Intelligence** | Power BI, DAX, Power Query, reporting |
 | **Data Engineering** | SQL, Snowflake, Databricks, data modeling |
