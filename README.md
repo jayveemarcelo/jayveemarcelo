@@ -13,16 +13,16 @@ This is where I keep the working parts behind the projects on [jayveemarcelo.com
 
 **[Travel Spend Analytics](https://github.com/jayveemarcelo/travel-spend-analytics)**<br>
 Did travel cost more because employees traveled more, or because rates went up? Hotel cost rose $394,013 in 2026, and about two thirds of that came from higher rates.<br>
-[See the live report](https://jayveemarcelo.com/work/travel-spend) · Data model, DAX, SQL, and the script that makes the data
+[See the Live Report](https://jayveemarcelo.com/work/travel-spend) · Data Model, DAX, SQL, Data Script
 
 ## What I Work With
 
 | Area | Tools and Methods |
 |---|---|
-| **Business Intelligence** | Power BI, DAX, Power Query, reporting |
-| **Data Engineering** | SQL, Snowflake, Databricks, data modeling |
-| **Automation** | Power Automate, workflows, integrations |
-| **Applied AI** | AI agents, AI-assisted analysis and coding |
+| **Business Intelligence** | Power BI, DAX, Power Query, Reporting |
+| **Data Engineering** | SQL, Snowflake, Databricks, Data Modeling |
+| **Automation** | Power Automate, Workflows, Integrations |
+| **Applied AI** | AI Agents, AI-Assisted Analysis, AI-Assisted Coding |
 
 All data in these projects is generated, so no real company or person is behind the numbers.
 
