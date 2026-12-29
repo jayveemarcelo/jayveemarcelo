@@ -13,7 +13,11 @@ This is where I keep the working parts behind the projects on [jayveemarcelo.com
 
 **[Travel Spend Analytics](https://github.com/jayveemarcelo/travel-spend-analytics)**<br>
 Did travel cost more because employees traveled more, or because rates went up? Hotel cost rose $394,013 in 2026, and about two thirds of that came from higher rates.<br>
-[See the Live Report](https://jayveemarcelo.com/work/travel-spend) · Data Model, DAX, SQL, Data Script
+[See the Live Report](https://jayveemarcelo.com/work/travel-spend) · Power BI, Data Model, DAX, SQL
+
+**[Contract Pipeline Analytics](https://github.com/jayveemarcelo/contract-pipeline-analytics)**<br>
+Where are contract requests getting stuck, and who are they waiting on? Open requests rose from 83 to 152 in 2026, and security reviews slowed the most.<br>
+[See the Live Report](https://jayveemarcelo.com/work/contract-pipeline) · Power BI, Data Model, DAX, SQL
 
 ## What I Work With
 
