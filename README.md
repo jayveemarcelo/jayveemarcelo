@@ -11,6 +11,10 @@ This is where I keep the working parts behind the projects on [jayveemarcelo.com
 
 ## Selected Work
 
+**[San Francisco Contracts](https://github.com/jayveemarcelo/san-francisco-contracts)**<br>
+Which city contracts end soon, and which are spending faster than planned? It uses real public data from [data.sf.gov](https://data.sf.gov/d/cqi5-hm2d), updated weekly. In late December 2026, 597 active contracts worth $2.18 billion were due to end within 90 days.<br>
+[See the Live Report](https://jayveemarcelo.com/work/san-francisco-contracts) · Power BI, DAX, SQL, Python, dbt, DuckDB, GitHub Actions
+
 **[Procurement Spend Analytics](https://github.com/jayveemarcelo/procurement-spend-analytics)**<br>
 Where is the money going, and how much of it is on contract? Spend rose 8.0% to $502.1 million in 2026, and 71.0% of it was on a contract in force.<br>
 [See the Live Report](https://jayveemarcelo.com/work/procurement-spend) · Power BI, Data Model, DAX, SQL
@@ -36,6 +40,6 @@ Which service orders are late, and what are they waiting on? 147 of 477 open ord
 | **Automation** | Power Automate, Workflows, Integrations |
 | **Applied AI** | AI Agents, AI-Assisted Analysis, AI-Assisted Coding |
 
-All data in these projects is generated, so no real company or person is behind the numbers.
+San Francisco Contracts uses the city's own public data. The data in the other four projects is generated, so no real company or person is behind those numbers.
 
 Did something here make you curious? [Say hello](https://jayveemarcelo.com/contact).
