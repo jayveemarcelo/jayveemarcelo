@@ -12,7 +12,7 @@ This is where I keep the working parts behind the projects on [jayveemarcelo.com
 ## Selected Work
 
 **[San Francisco Contracts](https://github.com/jayveemarcelo/san-francisco-contracts)**<br>
-Which city contracts end soon, and which are spending faster than planned? It uses real public data from [data.sf.gov](https://data.sf.gov/d/cqi5-hm2d), updated weekly. In late December 2026, 597 active contracts worth $2.18 billion were due to end within 90 days.<br>
+Which city contracts end soon, and which are spending faster than planned? It uses real public data from [data.sf.gov](https://data.sf.gov/d/cqi5-hm2d), updated weekly. End dates bunch up in June, so the report shows what to plan for first.<br>
 [See the Live Report](https://jayveemarcelo.com/work/san-francisco-contracts) · Power BI, DAX, SQL, Python, dbt, DuckDB, GitHub Actions
 
 **[Procurement Spend Analytics](https://github.com/jayveemarcelo/procurement-spend-analytics)**<br>
