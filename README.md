@@ -11,6 +11,10 @@ This is where I keep the working parts behind the projects on [jayveemarcelo.com
 
 ## Selected Work
 
+**[Procurement Spend Analytics](https://github.com/jayveemarcelo/procurement-spend-analytics)**<br>
+Where is the money going, and how much of it is on contract? Spend rose 8.0% to $502.1 million in 2026, and 71.0% of it was on a contract in force.<br>
+[See the Live Report](https://jayveemarcelo.com/work/procurement-spend) · Power BI, Data Model, DAX, SQL
+
 **[Travel Spend Analytics](https://github.com/jayveemarcelo/travel-spend-analytics)**<br>
 Did travel cost more because employees traveled more, or because rates went up? Hotel cost rose $394,013 in 2026, and about two thirds of that came from higher rates.<br>
 [See the Live Report](https://jayveemarcelo.com/work/travel-spend) · Power BI, Data Model, DAX, SQL
@@ -18,6 +22,10 @@ Did travel cost more because employees traveled more, or because rates went up? 
 **[Contract Pipeline Analytics](https://github.com/jayveemarcelo/contract-pipeline-analytics)**<br>
 Where are contract requests getting stuck, and who are they waiting on? Open requests rose from 83 to 152 in 2026, and security reviews slowed the most.<br>
 [See the Live Report](https://jayveemarcelo.com/work/contract-pipeline) · Power BI, Data Model, DAX, SQL
+
+**[Field Service Performance](https://github.com/jayveemarcelo/field-service-performance)**<br>
+Which service orders are late, and what are they waiting on? 147 of 477 open orders are past due, and waiting on parts is the biggest cause.<br>
+[See the Live Report](https://jayveemarcelo.com/work/field-service) · Power BI, Data Model, DAX, SQL
 
 ## What I Work With
 
