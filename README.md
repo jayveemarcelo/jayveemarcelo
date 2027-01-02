@@ -15,6 +15,10 @@ This is where I keep the working parts behind the projects on [jayveemarcelo.com
 Which city contracts end soon, and which are spending faster than planned? It uses real public data from [data.sf.gov](https://data.sf.gov/d/cqi5-hm2d), updated weekly. End dates bunch up in June, so the report shows what to plan for first.<br>
 [See the Live Report](https://jayveemarcelo.com/work/san-francisco-contracts) · Power BI, DAX, SQL, Python, dbt, DuckDB, GitHub Actions
 
+**[Company Financials Tracker](https://github.com/jayveemarcelo/company-financials-tracker)**<br>
+Which big companies changed the most in their latest annual report? It compares 50 large US companies using the numbers they filed with the [SEC](https://www.sec.gov/search-filings), checked for updates every day. Every number links to the filing behind it.<br>
+[See the Live Report](https://jayveemarcelo.com/work/company-financials) · Power BI, DAX, Python, GitHub Actions
+
 **[Procurement Spend Analytics](https://github.com/jayveemarcelo/procurement-spend-analytics)**<br>
 Where is the money going, and how much of it is on contract? Spend rose 8.0% to $502.1 million in 2026, and 71.0% of it was on a contract in force.<br>
 [See the Live Report](https://jayveemarcelo.com/work/procurement-spend) · Power BI, Data Model, DAX, SQL
@@ -40,6 +44,6 @@ Which service orders are late, and what are they waiting on? 147 of 477 open ord
 | **Automation** | Power Automate, Workflows, Integrations |
 | **Applied AI** | AI Agents, AI-Assisted Analysis, AI-Assisted Coding |
 
-San Francisco Contracts uses the city's own public data. The data in the other four projects is generated, so no real company or person is behind those numbers.
+San Francisco Contracts uses the city's own public data, and Company Financials Tracker uses public SEC filings. The data in the other four projects is generated, so no real company or person is behind those numbers.
 
 Did something here make you curious? [Say hello](https://jayveemarcelo.com/contact).
